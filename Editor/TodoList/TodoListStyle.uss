@@ -1,0 +1,3 @@
+#ListEntry > #TodoTextContainer > #TodoTextField > #unity-text-input {
+    color: rgb(195, 195, 195);
+}

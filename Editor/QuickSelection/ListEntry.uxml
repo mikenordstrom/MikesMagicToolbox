@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:VisualElement name="ListEntry" style="flex-grow: 0; flex-direction: row; justify-content: space-between;">
+        <ui:VisualElement name="IDContainer" style="flex-grow: 1; flex-direction: row;">
+            <ui:VisualElement name="Icon" style="flex-grow: 0; flex-shrink: 0; width: 15px; height: auto; -unity-background-scale-mode: scale-to-fit;" />
+            <ui:Label tabindex="-1" text="Label" parse-escape-sequences="true" display-tooltip-when-elided="true" name="ObjectName" style="-unity-text-align: middle-left;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="RenameContainer" style="flex-grow: 0; flex-direction: row; flex-shrink: 1;">
+            <ui:Button text="Open" parse-escape-sequences="true" display-tooltip-when-elided="true" name="OpenButton" />
+            <ui:Button text="X" parse-escape-sequences="true" display-tooltip-when-elided="true" name="RemoveButton" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

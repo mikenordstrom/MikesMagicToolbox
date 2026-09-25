@@ -1,0 +1,14 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <Style src="project://database/Packages/com.mikesmagictoolbox/Editor/TodoList/TodoListStyle.uss?fileID=7433441132597879392&amp;guid=e280523f3bb643c448bd25673353e8c9&amp;type=3#TodoListStyle" />
+    <ui:VisualElement name="ListEntry" style="flex-grow: 0; flex-direction: row; justify-content: space-between; padding-top: 3px; margin-bottom: 0; height: auto; padding-bottom: 3px;">
+        <ui:VisualElement name="IDContainer" style="flex-grow: 0; flex-direction: row;">
+            <ui:Toggle name="TodoCheckBox" style="align-items: flex-start; margin-top: 3px; flex-direction: row; align-self: flex-start;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="TodoTextContainer" style="flex-grow: 1; flex-shrink: 0;">
+            <ui:TextField hide-placeholder-on-focus="true" multiline="true" name="TodoTextField" select-all-on-mouse-up="false" select-all-on-focus="false" style="min-width: 0; flex-grow: 1; white-space: normal; margin-left: 0; margin-bottom: 0; margin-top: 0; margin-right: 0;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="RemoveContainer" style="flex-grow: 0; flex-direction: row; flex-shrink: 1; align-items: flex-start;">
+            <ui:Button text="X" parse-escape-sequences="true" display-tooltip-when-elided="true" name="RemoveButton" style="flex-shrink: 0; flex-direction: row; align-items: flex-start; align-self: flex-start;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

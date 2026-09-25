@@ -1,0 +1,19 @@
+{
+  "name": "com.mikesmagictoolbox",
+  "version": "1.0.0",
+  "displayName": "Mikes Magic Toolbox",
+  "description": "A collection of Unity editor tools: a scene view overlay toolbar plus bulk rename, quick selection, todo list, grid builder, align and randomize tools.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "author": {
+    "name": "Mike Nordstrom",
+    "url": "https://github.com/mikenordstrom/MikesMagicToolbox"
+  },
+  "keywords": [
+    "editor",
+    "tools",
+    "toolbar",
+    "overlay",
+    "productivity"
+  ]
+}

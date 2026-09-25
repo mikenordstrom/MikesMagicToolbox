@@ -1,0 +1,25 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" editor-extension-mode="True">
+    <Style src="project://database/Packages/com.mikesmagictoolbox/Editor/BulkRename/BulkRenameEditor.uss?fileID=7433441132597879392&amp;guid=dda66a216c9038a4287f761274e7258f&amp;type=3#BulkRenameEditor" />
+    <ui:VisualElement name="Container" style="flex-direction: row; flex-grow: 1;">
+        <ui:VisualElement name="OperationContainer" style="flex-grow: 1; min-width: 350px; max-width: 350px; width: 350px; flex-shrink: 0;">
+            <uie:Toolbar name="OperationToolbar" />
+            <ui:Label tabindex="-1" text="Operations" parse-escape-sequences="true" display-tooltip-when-elided="true" style="margin-top: 5px; margin-bottom: 3px; -unity-text-align: upper-center;" />
+            <ui:ListView name="OperationList" virtualization-method="DynamicHeight" reorderable="true" style="flex-grow: 0; margin-top: 5px; margin-right: 5px; margin-bottom: 5px; margin-left: 5px;" />
+            <ui:Button text="Add Operation" parse-escape-sequences="true" display-tooltip-when-elided="true" name="AddOperation" style="width: 150px; align-self: center; align-items: center; justify-content: center;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="ContentContainer" style="flex-grow: 1; min-width: auto; flex-shrink: 0;">
+            <uie:Toolbar name="ContentToolbar" />
+            <ui:VisualElement name="RenameContainer" style="flex-grow: 1; flex-direction: row;">
+                <ui:VisualElement name="PreviousNameContainer" style="flex-grow: 1; width: 50%; margin-top: 5px; margin-right: 5px; margin-bottom: 5px; margin-left: 5px;">
+                    <ui:Label tabindex="-1" text="Before" parse-escape-sequences="true" display-tooltip-when-elided="true" name="PreviousNameTitle" style="-unity-text-align: upper-center; margin-bottom: 3px; -unity-font-style: bold;" />
+                    <ui:ListView name="PreviousNameList" style="flex-grow: 1; background-color: rgb(48, 48, 48);" />
+                </ui:VisualElement>
+                <ui:VisualElement name="NewNameContainer" style="flex-grow: 1; width: 50%; margin-top: 5px; margin-right: 5px; margin-bottom: 5px; margin-left: 5px;">
+                    <ui:Label tabindex="-1" text="After" parse-escape-sequences="true" display-tooltip-when-elided="true" name="NewNameTitle" style="-unity-text-align: upper-center; margin-bottom: 3px; -unity-font-style: bold;" />
+                    <ui:ListView name="NewNameList" style="flex-grow: 1; background-color: rgb(48, 48, 48);" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Button text="Execute Rename" parse-escape-sequences="true" display-tooltip-when-elided="true" name="ExecuteOperation" style="margin-bottom: 5px;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

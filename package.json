@@ -1,6 +1,6 @@
 {
   "name": "com.mikesmagictoolbox",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Mikes Magic Toolbox",
   "description": "A collection of Unity editor tools: a scene view overlay toolbar plus bulk rename, quick selection, todo list, grid builder, align and randomize tools.",
   "unity": "6000.0",

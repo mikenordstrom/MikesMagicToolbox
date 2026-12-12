@@ -1,3 +1,11 @@
 #ListEntry > #TodoTextContainer > #TodoTextField > #unity-text-input {
     color: rgb(195, 195, 195);
+    white-space: normal;
+    min-width: 0;
+    flex-shrink: 1;
+}
+
+#ListEntry > #TodoTextContainer > #TodoTextField > #unity-text-input > TextElement {
+    white-space: normal;
+    min-width: 0;
 }

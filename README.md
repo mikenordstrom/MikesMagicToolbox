@@ -16,7 +16,7 @@ https://github.com/mikenordstrom/MikesMagicToolbox.git
 To pin a version, append a tag:
 
 ```
-https://github.com/mikenordstrom/MikesMagicToolbox.git#v1.0.0
+https://github.com/mikenordstrom/MikesMagicToolbox.git#v1.0.1
 ```
 
 Or add it directly to `Packages/manifest.json`:
